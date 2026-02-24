@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff5e4;
+}
+
+header {
+    background: #f8c8dc;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #6d4c41;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive; /* Updated font */
+    font-size: 42px; /* You can adjust */
+    margin-bottom: 10px;
+    color: #4b3621;
+    font-weight: 700; /* Bold for headings */
+}
+
+.hero p {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Clean subtitle font */
+    font-size: 16px;
+    color: #6b4f36;                             /* Warm chocolate color */
+    text-transform: uppercase;                  /* Optional style like screenshot */
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 15px;
+    color: #6d4c41;
+    font-weight: 500;
+}
+
+.btn-login, .btn-signup {
+    background: #b08968;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.btn-logout {
+    background: #8d6e63;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+main {
+    padding: 40px;
+}
+
+footer {
+    background: #f8c8dc;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    color: #6d4c41;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+button {
+    background: #b08968;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}

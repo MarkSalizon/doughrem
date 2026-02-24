@@ -1,0 +1,81 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: #fff8f0;
+}
+
+/* Form Container */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.auth-card {
+    background: #fff5e6;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+/* Heading */
+.auth-card h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    color: #4b3621;
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+.auth-card input[type="text"],
+.auth-card input[type="email"],
+.auth-card input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* Buttons */
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #c47f4f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.auth-card button:hover {
+    background: #b56f43;
+}
+
+/* Links */
+.auth-card p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.auth-card p a {
+    color: #4b3621;
+    text-decoration: none;
+}
+
+.auth-card p a:hover {
+    color: #c47f4f;
+}
